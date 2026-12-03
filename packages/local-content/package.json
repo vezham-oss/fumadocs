@@ -1,6 +1,6 @@
 {
   "name": "@vx-oss/docs-local-content",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "description": "Shared building blocks for local content sources in Fumadocs",
   "keywords": [
     "Docs",

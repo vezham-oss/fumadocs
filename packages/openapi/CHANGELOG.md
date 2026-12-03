@@ -1,5 +1,11 @@
 ## fumadocs-openapi@11.4.1
 
+## 1.0.18
+
+### Patch Changes
+
+- [`5f9e304`](https://github.com/vezham-oss/fumadocs/commit/5f9e30400e0f4bcde8d70d04e83f7f5629a8af1e) Thanks [@suresh-vtpl](https://github.com/suresh-vtpl)! - Version Bump
+
 ## 1.0.17
 
 ### Patch Changes
